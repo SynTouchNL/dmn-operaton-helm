@@ -2,6 +2,20 @@ apiVersion: v1
 entries:
   dmn-operaton:
   - apiVersion: v2
+    appVersion: 2.2.3
+    created: "2026-12-29T09:25:59.142821521Z"
+    dependencies:
+    - name: operaton
+      repository: https://operaton.github.io/operaton-helm/
+      version: 1.2.4
+    description: Helm chart for Operaton
+    digest: aea8407b9cb5c03eda016664076e52bb9490715aa5f3f822c036d8cdb0b83060
+    name: dmn-operaton
+    type: application
+    urls:
+    - https://github.com/SynTouchNL/dmn-operaton-helm/releases/download/dmn-operaton-0.0.6/dmn-operaton-0.0.6.tgz
+    version: 0.0.6
+  - apiVersion: v2
     appVersion: 2.1.5
     created: "2026-11-23T07:47:22.134149724Z"
     dependencies:
@@ -71,4 +85,4 @@ entries:
     urls:
     - https://github.com/SynTouchNL/dmn-operaton-helm/releases/download/dmn-operaton-0.0.1/dmn-operaton-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-23T07:47:22.134172918Z"
+generated: "2026-12-29T09:25:59.142836709Z"
