@@ -41,7 +41,7 @@ operaton:
   image:
     # Defaults to "operaton/<distribution>" when empty.
     repository: ghcr.io/syntouchnl/dmn-operaton-helm
-    tag: 2.2.2
+    tag: 2.2.3
     # Java version of the image: 17, 21 or 25. When set, "-jdk<javaVersion>" is
     # appended to the tag. When empty, the tag is used as is (the image default is Java 17).
     javaVersion: 25
@@ -176,12 +176,12 @@ operaton:
     enabled: false
     annotations:
       {}
-    # kubernetes.io/ingress.class: nginx
     # kubernetes.io/tls-acme: "true"
     hosts:
       - host: operaton.local
         paths:
           - /
+    ingressClassName: ""
     tls: []
     #  - secretName: operaton-tls
     #    hosts:
